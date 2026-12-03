@@ -46,7 +46,7 @@ nix run git+https://trev.zip/template/node.git
 ### action
 
 ```yaml
-- uses: spotdemo4/node-template@main
+- uses: trev-zip/node-template@main
 ```
 
 ### download
