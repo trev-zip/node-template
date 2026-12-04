@@ -7,7 +7,6 @@
   "editor.semanticHighlighting.enabled": true,
 
   "explorer.fileNesting.patterns": {
-    ".envrc.project": ".envrc",
     "flake.nix": "flake.lock,treefmt.toml",
     "README.md": "*.md,LICENSE",
     "package.json": "package-lock.json,.npmrc"
