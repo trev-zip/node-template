@@ -4,6 +4,11 @@
     "*.css": "tailwindcss"
   },
 
+  "files.readonlyInclude": {
+    "flake.lock": true,
+    "package-lock.json": true
+  },
+
   "editor.semanticHighlighting.enabled": true,
 
   "explorer.fileNesting.patterns": {
