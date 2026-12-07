@@ -9,21 +9,20 @@
   "read_only_files": ["flake.lock", "package-lock.json", "..."],
   "lsp": {
     "oxlint": {
+      "binary": {
+        "path": "oxlint",
+        "arguments": ["--lsp"]
+      },
       "initialization_options": {
         "settings": {
-          "configPath": null,
-          "run": "onType",
-          "disableNestedConfig": false,
           "fixKind": "safe_fix"
         }
       }
     },
     "oxfmt": {
-      "initialization_options": {
-        "settings": {
-          "fmt.configPath": null,
-          "run": "onSave"
-        }
+      "binary": {
+        "path": "oxfmt",
+        "arguments": ["--lsp"]
       }
     },
     "nixd": {
