@@ -1,5 +1,6 @@
 {
   "recommendations": [
+    "mkhl.direnv",
     "TypeScriptTeam.native-preview",
     "oxc.oxc-vscode",
     "jnoortheen.nix-ide",
