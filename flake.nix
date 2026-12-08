@@ -87,7 +87,7 @@
           default = pkgs.buildNpmPackage (
             final: with pkgs.lib; {
               pname = "node-template";
-              version = "0.18.0";
+              version = "0.19.0";
 
               src = fileset.toSource {
                 root = ./.;
